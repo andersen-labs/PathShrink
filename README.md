@@ -1,3 +1,5 @@
+<p align="center"><img src="https://raw.githubusercontent.com/andersen-labs/.github/main/profile/assets/repos/PathShrink.svg" width="100%" alt="PathShrink"></p>
+
 <div align="center">
 
 # PathShrink
